@@ -1,1 +1,44 @@
-Welcome to the Cards-and-Dices-reborn wiki!
+# Ressources diverses
+## Graphisme
+**UI**
+* [Tuto UI unity (Canvas & buttons)](https://www.youtube.com/watch?v=IuuKUaZQiSU)
+* [UI menu, stretching & ratio](https://www.youtube.com/watch?v=lF26yGJbsQk)
+
+**Cards**
+* [3D card with canvas](https://www.reddit.com/r/Unity3D/comments/mmy1iz/creating_a_3d_card_prefab/)
+    * [Example](https://imgur.com/a/8OeaSum)
+
+**IA**
+* [Annuaire d'outils IA](https://aitoptools.com/)
+    * [Textures 3D](https://www.texturelab.xyz/)
+    * [Textures 2D](https://pixela.ai/)
+    * [Night Cafe](https://creator.nightcafe.studio/my-creations)
+    * [Pixel Ai generator](https://perchance.org/ai-pixel-art-generator)
+* [UI with IA](https://medium.muz.li/ai-powered-design-the-future-of-user-interfaces-399bd3f10472)
+* [Consistent Characters with Midjourney](https://www.youtube.com/watch?v=rZ-ljDmtbZg)
+* [I Tried MidJourney to create 2D Assets for Game in Unity](https://www.youtube.com/watch?v=-Z18PWEOj1I)
+
+
+## Architecture
+* [[Book] Unity architecture](https://unity-architecture.com/)
+* [[Book] Game Programming patterns](https://gameprogrammingpatterns.com/contents.html)
+* [Overall Game Architecture](https://www.youtube.com/watch?v=tE1qH8OxO2Y)
+* [How to Program in Unity: State Machines Explained](https://www.youtube.com/watch?v=Vt8aZDPzRjI)
+* [How to Program in Unity: Observer Pattern Explained](https://www.youtube.com/watch?v=NY_fzd8g5MU)
+* [Observer Pattern - Implementation with events](https://www.youtube.com/watch?v=Yy7Dt2usGy0)
+
+***
+***
+
+# Sommaire
+## Brainstorming
+* [Cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
+* [Interface](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-Interface)
+* [Système de dés](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Syst%C3%A8me-de-d%C3%A9s-avec-Tier)
+* [Progression et engagement](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Progression-&-engagement)
+
+## Doc fonctionnelle
+* [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
+
+## Doc technique
+* [Ajouter un nouveau type d'entité](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Ajouter-un-nouveau-type-d'entit%C3%A9)
