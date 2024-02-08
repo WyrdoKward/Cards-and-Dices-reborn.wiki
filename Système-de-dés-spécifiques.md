@@ -79,3 +79,8 @@ Par exemple on peut imaginer les différentes variations du dé d'exploration :
 * "Chercheur de trésors" `R1,R1,C2,R2,R2,T1`  
 * "Chasseur" `R1,T1,T1,T2,T2,?`  
 * ...
+
+### Idées de faces
+
+## Physique
+### Idées de faces
