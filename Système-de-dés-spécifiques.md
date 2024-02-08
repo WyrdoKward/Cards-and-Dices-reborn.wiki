@@ -22,9 +22,9 @@ Comment voir les D d'un point de vue de l'histoire ?
 
 ## Interaction "complexe"
 **Exemple** : F => T
-* T spawn et lance son timer (Est ce que l'exécution de la menace nécessite un dé ?? On peut faire une v1 avec toujours la meme action prévisible à la fin du timer. L'aléatoire est seulement pour le combat. )
+* T spawn et lance son timer 
 * Si rien n'est fait : 
-    * Fin du timer : Exécution de la menace
+    * Fin du timer : Exécution de la menace (Est ce que l'exécution de la menace nécessite un dé ?? On peut faire une v1 avec toujours la meme action prévisible à la fin du timer. L'aléatoire est seulement pour le combat. )
 * Si snap F => T
     * Timer change de couleur pour montrer qu'on est dans une chaîne d'action différente (?)
     * F et T lancent leur dé de "combat" selon la situation
