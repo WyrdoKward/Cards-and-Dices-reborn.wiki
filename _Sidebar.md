@@ -1,12 +1,12 @@
 # Brainstorming
-* [Cartes](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-de-cartes)
-* [Interface](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Id%C3%A9es-Interface)
-* [Système de dés](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Syst%C3%A8me-de-d%C3%A9s-avec-Tier)
+* [Cartes](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Id%C3%A9es-de-cartes)
+* [Interface](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Id%C3%A9es-Interface)
+* [Système de dés](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Syst%C3%A8me-de-d%C3%A9s-avec-Tier)
 * [Système de dés spécifiques](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Syst%C3%A8me-de-d%C3%A9s-sp%C3%A9cifiques)
-* [Progression et engagement](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Progression-&-engagement)
+* [Progression et engagement](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Progression-&-engagement)
 
 # Doc fonctionnelle
-* [Threat](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Threat)
+* [Threat](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Threat)
 
 # Doc technique
-* [Ajouter un nouveau type d'entité](https://github.com/WyrdoKward/Project-Cards-and-Dices/wiki/Ajouter-un-nouveau-type-d'entit%C3%A9)
+* [Ajouter un nouveau type d'entité](https://github.com/WyrdoKward/Cards-and-Dices-reborn/wiki/Ajouter-un-nouveau-type-d'entit%C3%A9)
