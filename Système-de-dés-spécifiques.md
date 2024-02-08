@@ -10,6 +10,31 @@ Comment voir les D d'un point de vue de l'histoire ?
    * PNJ d'amélioration serait plutôt un shaman/magicien ?
 
 
+# Lancer du dé
+* Les dés se lancent dès le début du timer, pour que le joueur puisse voir en avance les résultats qui seront appliqués lorsque le timer atteint 0.
+* Selon le type de dés/d'interaction, les dés sont lancés différemment.
+## Interaction "simple"
+**Exemple** : F => L : Exploration : 
+* Snap F sur L
+* Le Timer d'explo démarre (durée selon D et L)
+* F lance son dé d'explo
+* Fin du timer : on lance l'action adéquate selon le résultat
+
+## Interaction "complexe"
+**Exemple** : F => T
+* T spawn et lance son timer (Est ce que l'exécution de la menace nécessite un dé ?? On peut faire une v1 avec toujours la meme action prévisible à la fin du timer. L'aléatoire est seulement pour le combat. )
+* Si rien n'est fait : 
+    * Fin du timer : Exécution de la menace
+* Si snap F => T
+    * Timer change de couleur pour montrer qu'on est dans une chaîne d'action différente (?)
+    * F et T lancent leur dé de "combat" selon la situation
+    * Les dés ont leur propre timer et son lancés en boucle (permet de simuler un combat et d'ajouter des F qui combattent la menace ensemble)
+        * Le D de la T est résolu à la fin du timer originel de la T
+        * Les D des F sont résolus à la fin de leur propre timer et relancés dans la foulée si la menace est tjs là => Permet des actions + variées en combat.
+
+UX : Nécessite de faire apparaitre des timers en regard de chaque carte impliquée.
+* Créer une sous-zone avec les cartes face à face au lieu de les stacker ?
+
 # Evolution
 
 ## Slots
