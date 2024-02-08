@@ -32,8 +32,11 @@ Comment voir les D d'un point de vue de l'histoire ?
         * Le D de la T est résolu à la fin du timer originel de la T
         * Les D des F sont résolus à la fin de leur propre timer et relancés dans la foulée si la menace est tjs là => Permet des actions + variées en combat.
 
-UX : Nécessite de faire apparaitre des timers en regard de chaque carte impliquée.
+### Conséquences :
+**UX** : Nécessite de faire apparaitre des timers en regard de chaque carte impliquée.
 * Créer une sous-zone avec les cartes face à face au lieu de les stacker ?
+
+**Dés** : possèdent un attribut "durée"
 
 # Evolution
 
