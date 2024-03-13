@@ -34,7 +34,8 @@ Comment voir les D d'un point de vue de l'histoire ?
 
 ### Conséquences :
 **UX** : Nécessite de faire apparaitre des timers en regard de chaque carte impliquée.
-* Créer une sous-zone avec les cartes face à face au lieu de les stacker ?
+* Créer une sous-zone avec les cartes face à face au lieu de les stacker ? (Stacklands)
+![image](https://github.com/WyrdoKward/Cards-and-Dices-reborn/assets/42283252/b991150e-2082-443f-85d8-ac56044d4080)
 
 **Dés** : possèdent un attribut "durée"
 
