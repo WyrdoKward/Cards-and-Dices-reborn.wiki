@@ -8,6 +8,8 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
 
 * Rendre un PNJ "alternant" (Jekyll/Hyde) selon un cycle à définir
 
+* Des T pourraient rechercher des cartes (R,O) correspondant à des objets "interdits" (selon le contexte de l'histoire). Si ils en trouvent sur le board => génèrent d'autres problèmes
+
 # PNJ
 
 * "Marchand de hazard" : Contre une somme, il donne un "booster" de cartes (=> A voir quels types de cartes peut contenir ce booster...)
