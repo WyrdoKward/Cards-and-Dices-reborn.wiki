@@ -25,5 +25,10 @@ Chaque carte donne un peu d'infos sur le lore _(à la manière de Dark Souls ?)_
 Le système de dés (ou de random dans le prototype) donne un petit shot de dopamine à chaque succès.  
 L'amélioration des `F`/`I` et des dés donne des objectifs moyen terme qui engagent le joueur.
 
+## Rejouabilité
+
+On peut imaginer plusieurs situations de départ différentes que le joueur peut choisir ou débloquer.  
+=> Les Legacy de CS
+
 # Challenges
 Les menaces doivent être diverses dans leur finalité ou dans leur forme afin de toujours surprendre le joueur avec de nouveaux challenges.  
