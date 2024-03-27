@@ -17,7 +17,7 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
 # PNJ
 
 * "Marchand de hazard" : Contre une somme, il donne un "booster" de cartes (=> A voir quels types de cartes peut contenir ce booster...)
-* "Mad bad and Dangerous to know" => The Byronic Man, Cradle of Filth
+* "Mad, Bad and Dangerous to know" => The Byronic Man, Cradle of Filth
 
 # Followers
 
