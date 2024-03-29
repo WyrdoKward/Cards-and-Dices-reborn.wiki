@@ -13,6 +13,8 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
 * Altération permanente qui fixe de nouveaux objectifs secondaires : type transformation Vampire de Oblivion, ou transformation en Goule de CS.
 => ex : vampire : Une T "thirst" qui apparait périodiquement et qui est résolue en lui donnant une carte "blood". A charge donc au joueur de se procurer la ressource nécessaire sous peine de conséquence + fâcheuses...
 
+* Ennemi de type "ressource" : pas vraiement dangereux, plutot à "chasser" et il fourni des rerssource.
+    * Ex : un animal ou le Fountain dans Slice and Dice qui donne du mana.
 
 # PNJ
 
