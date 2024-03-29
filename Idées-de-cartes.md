@@ -28,3 +28,4 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
 # Expeditions
 
 # Quetes
+* Her Ghost in the Fog pourrait être une trame de quete avec les différentes étapes successives (Découvert du corps, puis la clé, puis trouver l'église, puis la vengeance) [Analyse](https://www.youtube.com/watch?v=xZvD1pvSaBQ)
