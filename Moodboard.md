@@ -7,6 +7,7 @@
 ### Influences
 * Dark Souls => l'univers général
 * Cradle of Filth => les textes, références littéraires et religieuses
+* Binding of Isaac => Idem, les références religieuses un peu glauques
 * Cultist Simulator => Lovecraftien, métaphysique
 
 # Style Graphique
