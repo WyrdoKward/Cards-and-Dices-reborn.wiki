@@ -26,3 +26,5 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
 # Locations
 
 # Expeditions
+
+# Quetes
