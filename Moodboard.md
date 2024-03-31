@@ -16,6 +16,9 @@
 ![image](https://github.com/WyrdoKward/Cards-and-Dices-reborn/assets/42283252/7cd905a0-6764-48e4-a415-fb1e5aecb363)  
 ![image](https://github.com/WyrdoKward/Cards-and-Dices-reborn/assets/42283252/95bae19f-c87d-47a5-a749-12f4453bf243)
 
+## Artistes
+[Thiago Lehmann](https://www.artstation.com/thiagolehmann)
+
 # Gameplay
 ## Cultist Simulator
 * De nombreuses cartes différentes qui ne repréntent pas que des éléments classiques d'un jeu.  
