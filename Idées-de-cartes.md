@@ -6,14 +6,17 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
     * Un PNJ pourrait se transformer en menace
     * Un lieu pourrait devenir + dangereux à explorer (Ajout de loot négatifs, altérations pour les followers...)
 
+* "Corrompre" le dé d'un F : 
+    * ex : Modification d'une face
+
 * Rendre un PNJ "alternant" (Jekyll/Hyde) selon un cycle à définir
 
-* Des T pourraient rechercher des cartes (R,O) correspondant à des objets "interdits" (selon le contexte de l'histoire). Si ils en trouvent sur le board => génèrent d'autres problèmes
+* Des T pourraient rechercher des cartes (R,O) correspondant à des objets "interdits" (selon le contexte de l'histoire). Si ils en trouvent sur le board => génèrent d'autres problèmes (Cf Détective de CS)
 
 * Altération permanente qui fixe de nouveaux objectifs secondaires : type transformation Vampire de Oblivion, ou transformation en Goule de CS.
 => ex : vampire : Une T "thirst" qui apparait périodiquement et qui est résolue en lui donnant une carte "blood". A charge donc au joueur de se procurer la ressource nécessaire sous peine de conséquence + fâcheuses...
 
-* Ennemi de type "ressource" : pas vraiement dangereux, plutot à "chasser" et il fourni des rerssource.
+* Ennemi de type "ressource" : pas vraiement dangereux, plutot à "chasser" et il fourni des ressource.
     * Ex : un animal ou le Fountain dans Slice and Dice qui donne du mana.
 
 # PNJ
