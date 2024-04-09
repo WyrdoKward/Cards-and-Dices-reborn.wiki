@@ -7,7 +7,7 @@ Ne pas faire que des menaces qui font des "dégats" bruts ou détruisent d'autre
     * Un lieu pourrait devenir + dangereux à explorer (Ajout de loot négatifs, altérations pour les followers...)
 
 * "Corrompre" le dé d'un F : 
-    * ex : Modification d'une face, temporaire ou permanent (jusqu'à trouver un remède)
+    * ex : Modification d'une face, temporaire ou permanent (jusqu'à trouver un moyen d'y remédier)
 
 * Rendre un PNJ "alternant" (Jekyll/Hyde) selon un cycle à définir
 
