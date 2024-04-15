@@ -5,6 +5,10 @@
 * [UI menu, stretching & ratio](https://www.youtube.com/watch?v=lF26yGJbsQk)
 * [Tuto outline with shader](https://www.youtube.com/watch?v=mRDG5sQYjdo)
 
+**Animation**  
+
+A key technique for creating smooth pixel art animations in Unity involves applying interpolation between frames. This method, often referred to as "tweening," helps create smoother transitions by automatically generating intermediate frames between keyframes in an animation sequence. Interpolation is particularly useful in pixel art animations, where the stylistic choice of limited pixel density and deliberate frame rate can sometimes lead to choppy motion.
+
 **Cards**
 * [3D card with canvas](https://www.reddit.com/r/Unity3D/comments/mmy1iz/creating_a_3d_card_prefab/)
     * [Example](https://imgur.com/a/8OeaSum)
